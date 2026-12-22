@@ -30,33 +30,33 @@ appConfig:
 
 sections:
   - name: 资讯中心
-  icon: fas fa-newspaper
-  displayData:
-    cols: 2
-    itemSize: medium
-  widgets:
-    - type: rss
-      options:
-        rssUrl: https://feeds.bbci.co.uk/news/world/rss.xml
-        limit: 5
-    - type: rss
-      options:
-        rssUrl: https://hnrss.org/frontpage
-        limit: 5
-    - type: rss
-      options:
-        rssUrl: https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans
-        limit: 5
-  items:
-    - title: BBC 国际新闻
-      icon: fas fa-globe
-      url: https://www.bbc.com/news
-    - title: Hacker News
-      icon: fab fa-hacker-news
-      url: https://news.ycombinator.com
-    - title: Google 新闻
-      icon: fas fa-newspaper
-      url: https://news.google.com
+    icon: fas fa-newspaper
+    displayData:
+      cols: 2
+      itemSize: medium
+    widgets:
+      - type: rss
+        options:
+          rssUrl: https://feeds.bbci.co.uk/news/world/rss.xml
+          limit: 5
+      - type: rss
+        options:
+          rssUrl: https://hnrss.org/frontpage
+          limit: 5
+      - type: rss
+        options:
+          rssUrl: https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+          limit: 5
+    items:
+      - title: BBC 国际新闻
+        icon: fas fa-globe
+        url: https://www.bbc.com/news
+      - title: Hacker News
+        icon: fab fa-hacker-news
+        url: https://news.ycombinator.com
+      - title: Google 新闻
+        icon: fas fa-newspaper
+        url: https://news.google.com
 
   - name: AI 中心
     icon: fas fa-brain
