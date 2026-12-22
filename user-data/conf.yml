@@ -1,14 +1,39 @@
+
+pageInfo:
+  title: 我的个人门户
+  description: 新闻、AI、GitHub 与常用工具
+  navLinks:
+    - title: GitHub
+      path: https://github.com
+    - title: Cloudflare
+      path: https://dash.cloudflare.com
+
+appConfig:
+  theme: colorful
+  language: zh
+
+sections:
   - name: 资讯中心
     icon: fas fa-newspaper
-    widgets:
-      - type: rss-feed
-        options:
-          rssUrl: https://feeds.bbci.co.uk/news/world/rss.xml
-          title: BBC 国际新闻
-          updateInterval: 1800
+    items:
+      - title: BBC 国际新闻
+        description: 国际新闻 RSS 来源
+        icon: fas fa-globe
+        url: https://www.bbc.com/news
+      - title: Hacker News
+        description: 科技与互联网资讯
+        icon: fab fa-hacker-news
+        url: https://news.ycombinator.com
 
-      - type: rss-feed
-        options:
-          rssUrl: https://hnrss.org/frontpage
-          title: Hacker News
-          updateInterval: 1800
+  - name: 常用网站
+    icon: fas fa-star
+    items:
+      - title: GitHub
+        icon: fab fa-github
+        url: https://github.com
+      - title: ChatGPT
+        icon: fas fa-robot
+        url: https://chatgpt.com
+      - title: Cloudflare
+        icon: fas fa-cloud
+        url: https://dash.cloudflare.com
