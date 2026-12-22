@@ -35,15 +35,17 @@ sections:
       cols: 2
       itemSize: medium
     widgets:
-      - type: rss
+      - type: rss-feed
         options:
           rssUrl: https://feeds.bbci.co.uk/news/world/rss.xml
           limit: 5
-      - type: rss
+
+      - type: rss-feed
         options:
           rssUrl: https://hnrss.org/frontpage
           limit: 5
-      - type: rss
+
+      - type: rss-feed
         options:
           rssUrl: https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans
           limit: 5
