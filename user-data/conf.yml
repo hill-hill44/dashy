@@ -8,9 +8,24 @@ pageInfo:
     - title: Cloudflare
       path: https://dash.cloudflare.com
 
+
 appConfig:
-  theme: colorful
   language: zh
+  startingView: home
+  theme: one-dark
+  layout: auto
+  iconSize: medium
+  contentMaxWidth: 1400px
+  defaultOpeningMethod: newtab
+  preventWriteToDisk: true
+  customColors:
+    one-dark:
+      primary: '#61afef'
+      background: '#171b26'
+      background-darker: '#11151e'
+      background-lighter: '#252c3a'
+      item-background: '#202838'
+
 
 sections:
   - name: 资讯中心
